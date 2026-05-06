@@ -8,6 +8,7 @@ env:
 jobs:
     variables-in-git:
         runs-on: ubuntu-latest
+        environment: env_var
         steps:
             - name: print org var
               run: |
