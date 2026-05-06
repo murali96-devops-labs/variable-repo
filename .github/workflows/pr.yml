@@ -13,5 +13,5 @@ jobs:
               run: |
                echo "org_value=${{ vars.ORG_VAR}}"
                echo "repo_value=${{ vars.REPO_VAR}}"
-               echo "env_value=${{ vars.ENV_VAR_VALUE}}"
+               echo "env_value=${{ vars.ENV_VAR}}"
                echo "workflow_message=$ WORKFLOW_MESSAGE"
