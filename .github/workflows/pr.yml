@@ -17,7 +17,7 @@ jobs:
                echo "env_value=${{ vars.ENV_VAR_VALUE}}"
                echo "workflow_message=$ WORKFLOW_MESSAGE"
 
-               echo"PRINT CONTEXT SRUCTURE"
+               echo "PRINT CONTEXT SRUCTURE"
 
             - name: print github context
               run: echo '${{ toJSON(github) }}'
